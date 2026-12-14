@@ -1,16 +1,45 @@
-# React + Vite
+# TrustCheck - Haidy's part
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Role:** Learning pages and message analyzer
 
-Currently, two official plugins are available:
+This is Haidy's part of the TrustCheck final project (React + Vite).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**My part:** The Learn page, the Quiz page, and the message analyzer.
 
-## React Compiler
+## Pages in this project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Learn (/learn), Quiz (/quiz), Message analyzer (/message)
 
-## Expanding the Oxlint configuration
+## My files
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `src/pages/Learn.jsx`
+- `src/pages/Quiz.jsx`
+- `src/data/scamTypes.js`
+- `src/data/quizQuestions.js`
+- `src/utils/messageRules.js`
+- `src/components/MessageChecker.jsx`
+
+## Temporary files (only for testing alone)
+
+- `src/pages/MessageOnly.jsx`
+
+## Files from teammates (needed to run, do not edit here)
+
+- `src/styles/style.css` (Yousef)
+- `src/components/Navbar.jsx` (Yousef)
+- `src/components/ResultBox.jsx` (Yousef)
+- `src/main.jsx` (Sedin)
+- `src/components/Footer.jsx` (Sedin)
+- `src/utils/linkRules.js` (Sedin)
+
+## How to run
+
+1. Install Node.js (version 18 or higher)
+2. `npm install`
+3. `npm run dev`
+4. Open the link that appears (usually http://localhost:5173)
+
+## How it joins the main project
+
+1. Copy your own files into the main project (same folders).
+2. Do not copy MessageOnly.jsx: in the main project the message analyzer is a tab inside Mohamed's Check page.
